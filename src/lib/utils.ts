@@ -31,9 +31,14 @@ export function formatDateTime(iso: string) {
     month: "short",
     hour: "2-digit",
     minute: "2-digit",
+    hourCycle: "h12",
   })
 }
 
 export function formatTime(iso: string) {
-  return new Date(iso).toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" })
+  return new Date(iso).toLocaleTimeString("en-IN", {
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h12",
+  })
 }
